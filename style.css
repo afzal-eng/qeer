@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background-color: #f4cfa9; /* бежевый фон */
+    padding: 20px;
+    position: relative;
+}
+
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    font-weight: bold;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.logo {
+      width: 100px;
+ 
+  }
+
+
+
+
+.coffee-img {
+    max-width: 500px;
+    width: 100%;
+
+    border-radius: 5px;
+}
